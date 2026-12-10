@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="SOLARA logo concept">
+  <title>SOLARA — Solar • Power • Innovation</title>
+  <rect width="1200" height="900" fill="#100e0a"/>
+  <rect x="60" y="60" width="1080" height="780" fill="none" stroke="#f2ecdd22" stroke-width="2"/>
+  <rect x="72" y="72" width="1056" height="756" fill="none" stroke="#f2ecdd14" stroke-width="1"/>
+
+  <!-- Sun mark -->
+  <g stroke="#c9a227" stroke-width="6" stroke-linecap="round">
+    <circle cx="600" cy="370" r="78" fill="none"/>
+    <line x1="708" y1="370" x2="748" y2="370"/>
+    <line x1="693.5" y1="424" x2="728.2" y2="444"/>
+    <line x1="654" y1="463.5" x2="674" y2="498.2"/>
+    <line x1="600" y1="478" x2="600" y2="518"/>
+    <line x1="546" y1="463.5" x2="526" y2="498.2"/>
+    <line x1="506.5" y1="424" x2="471.8" y2="444"/>
+    <line x1="492" y1="370" x2="452" y2="370"/>
+    <line x1="506.5" y1="316" x2="471.8" y2="296"/>
+    <line x1="546" y1="276.5" x2="526" y2="241.8"/>
+    <line x1="600" y1="262" x2="600" y2="222"/>
+    <line x1="654" y1="276.5" x2="674" y2="241.8"/>
+    <line x1="693.5" y1="316" x2="728.2" y2="296"/>
+  </g>
+  <circle cx="600" cy="370" r="10" fill="#c9a227"/>
+
+  <!-- Wordmark -->
+  <text x="600" y="588" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="108" letter-spacing="24" fill="#f2ecdd">SOLARA</text>
+  <text x="606" y="652" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="9" fill="#c9a227">SOLAR • POWER • INNOVATION</text>
+
+  <line x1="420" y1="692" x2="780" y2="692" stroke="#f2ecdd22" stroke-width="1"/>
+  <text x="600" y="724" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4" fill="#f2ecdd66">ACADEMIC BUSINESS CONCEPT · BSHM – 4D · OMSU</text>
+</svg>

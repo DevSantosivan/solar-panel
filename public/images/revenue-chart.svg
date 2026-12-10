@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="SOLARA illustrative Year 1 revenue trajectory chart">
+  <title>SOLARA Year 1 revenue trajectory — illustrative, simulated academic concept</title>
+
+  <rect width="1200" height="760" fill="#100e0a"/>
+
+  <text x="100" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#f2ecdd">SOLARA — YEAR 1 REVENUE TRAJECTORY</text>
+  <text x="100" y="98" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f2ecdd99">Illustrative ramp relative to target monthly capacity — no peso values implied</text>
+
+  <!-- Grid -->
+  <g stroke="#f2ecdd" stroke-opacity="0.08" stroke-width="1">
+    <line x1="140" y1="480" x2="1130" y2="480"/>
+    <line x1="140" y1="370" x2="1130" y2="370"/>
+    <line x1="140" y1="260" x2="1130" y2="260"/>
+    <line x1="140" y1="150" x2="1130" y2="150"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#f2ecdd66" text-anchor="end">
+    <text x="128" y="484">25%</text>
+    <text x="128" y="374">50%</text>
+    <text x="128" y="264">75%</text>
+    <text x="128" y="154">100%</text>
+  </g>
+  <text x="36" y="380" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#f2ecdd66" transform="rotate(-90 36 380)" text-anchor="middle">% OF TARGET MONTHLY CAPACITY</text>
+
+  <!-- Bars -->
+  <g fill="#c9a227">
+    <rect x="152" y="510.8" width="58" height="79.2" opacity="0.55"/>
+    <rect x="234.5" y="484.4" width="58" height="105.6" opacity="0.6"/>
+    <rect x="317" y="458" width="58" height="132" opacity="0.65"/>
+    <rect x="399.5" y="422.8" width="58" height="167.2" opacity="0.7"/>
+    <rect x="482" y="383.2" width="58" height="206.8" opacity="0.75"/>
+    <rect x="564.5" y="348" width="58" height="242" opacity="0.8"/>
+    <rect x="647" y="317.2" width="58" height="272.8" opacity="0.82"/>
+    <rect x="729.5" y="282" width="58" height="308" opacity="0.84"/>
+    <rect x="812" y="255.6" width="58" height="334.4" opacity="0.86"/>
+    <rect x="894.5" y="224.8" width="58" height="365.2" opacity="0.88"/>
+    <rect x="977" y="194" width="58" height="396" opacity="0.9"/>
+    <rect x="1059.5" y="167.6" width="58" height="422.4" opacity="0.95"/>
+  </g>
+
+  <!-- Trend line -->
+  <polyline points="181,510.8 263.5,484.4 346,458 428.5,422.8 511,383.2 593.5,348 676,317.2 758.5,282 841,255.6 923.5,224.8 1006,194 1088.5,167.6" fill="none" stroke="#f2ecdd" stroke-width="2" stroke-dasharray="7 7" opacity="0.55"/>
+
+  <!-- Baseline + months -->
+  <line x1="140" y1="590" x2="1130" y2="590" stroke="#c9a227" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f2ecdd99" text-anchor="middle">
+    <text x="181" y="622">JAN</text>
+    <text x="263.5" y="622">FEB</text>
+    <text x="346" y="622">MAR</text>
+    <text x="428.5" y="622">APR</text>
+    <text x="511" y="622">MAY</text>
+    <text x="593.5" y="622">JUN</text>
+    <text x="676" y="622">JUL</text>
+    <text x="758.5" y="622">AUG</text>
+    <text x="841" y="622">SEP</text>
+    <text x="923.5" y="622">OCT</text>
+    <text x="1006" y="622">NOV</text>
+    <text x="1088.5" y="622">DEC</text>
+  </g>
+  <text x="635" y="654" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="4" fill="#f2ecdd66">MONTHS AFTER LAUNCH — YEAR 1</text>
+
+  <!-- Annotations -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c9a227">
+    <line x1="181" y1="505" x2="181" y2="446" stroke="#c9a227" stroke-width="1" opacity="0.6"/>
+    <text x="188" y="438">LAUNCH &amp; GRAND OPENING</text>
+
+    <line x1="511" y1="378" x2="511" y2="318" stroke="#c9a227" stroke-width="1" opacity="0.6"/>
+    <text x="518" y="310">DRY-SEASON PEAK (MAR–MAY)</text>
+
+    <line x1="1088.5" y1="162" x2="1088.5" y2="116" stroke="#c9a227" stroke-width="1" opacity="0.6"/>
+    <text x="1081" y="106" text-anchor="end">NEAR-FULL FLEET UTILIZATION</text>
+  </g>
+
+  <text x="635" y="716" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#f2ecdd66">ILLUSTRATIVE PROJECTION · SIMULATED ACADEMIC CONCEPT · REPLACE WITH THE OFFICIAL BUSINESS PLAN FIGURE ANYTIME</text>
+</svg>

@@ -38,7 +38,7 @@ export default function Promotions() {
       <section className="section">
         <div className="container">
           <PlanFigure
-            visual={PLAN_VISUALS.find((v) => v.file === 'promo-banner.png')!}
+            visual={PLAN_VISUALS.find((v) => v.file === 'promo-banner')!}
             large
           />
         </div>

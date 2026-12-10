@@ -40,7 +40,7 @@ export default function Team() {
       <section className="section">
         <div className="container">
           <PlanFigure
-            visual={PLAN_VISUALS.find((v) => v.file === 'orgchart.png')!}
+            visual={PLAN_VISUALS.find((v) => v.file === 'orgchart')!}
             large
           />
         </div>

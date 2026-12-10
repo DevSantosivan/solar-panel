@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860" role="img" aria-label="SOLARA proposed 112 sq.m facility floor plan">
+  <title>SOLARA proposed facility layout — 112 sq.m, seven zones (Figure A-1)</title>
+
+  <rect width="1200" height="860" fill="#100e0a"/>
+
+  <!-- Title block -->
+  <text x="100" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#f2ecdd">SOLARA — PROPOSED FACILITY LAYOUT</text>
+  <text x="100" y="100" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f2ecdd99">Figure A-1 · Total 112 sq.m · zones drawn proportional to area</text>
+
+  <!-- Compass -->
+  <g stroke="#f2ecdd88" stroke-width="2" fill="none">
+    <line x1="1105" y1="108" x2="1105" y2="62"/>
+  </g>
+  <polygon points="1097,74 1113,74 1105,58" fill="#f2ecdd88"/>
+  <text x="1105" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#f2ecdd88">N</text>
+
+  <!-- Building outline -->
+  <rect x="100" y="140" width="880" height="420" fill="#171410" stroke="#c9a227" stroke-width="3"/>
+
+  <!-- Top row (278 deep) -->
+  <g>
+    <rect x="100" y="140" width="214" height="278" fill="#16130f" stroke="#c9a22755" stroke-width="1.5"/>
+    <rect x="314" y="140" width="393" height="278" fill="#1a1712" stroke="#c9a22755" stroke-width="1.5"/>
+    <rect x="707" y="140" width="166" height="278" fill="#16130f" stroke="#c9a22755" stroke-width="1.5"/>
+    <rect x="873" y="140" width="107" height="278" fill="#1a1712" stroke="#c9a22755" stroke-width="1.5"/>
+  </g>
+
+  <!-- Front row (142 deep, street side) -->
+  <g>
+    <rect x="100" y="418" width="486" height="142" fill="#1a1712" stroke="#c9a22755" stroke-width="1.5"/>
+    <rect x="586" y="418" width="394" height="142" fill="#16130f" stroke="#c9a22755" stroke-width="1.5"/>
+  </g>
+
+  <!-- Zone labels -->
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="207" y="268" font-size="17" font-weight="bold" fill="#f2ecdd">ADMIN &amp;</text>
+    <text x="207" y="292" font-size="17" font-weight="bold" fill="#f2ecdd">FINANCE OFFICE</text>
+    <text x="207" y="324" font-size="15" fill="#c9a227">18.0 sq.m</text>
+
+    <text x="510" y="262" font-size="18" font-weight="bold" fill="#f2ecdd">SECURE SOLAR INVENTORY</text>
+    <text x="510" y="290" font-size="18" font-weight="bold" fill="#f2ecdd">WAREHOUSE</text>
+    <text x="510" y="322" font-size="15" fill="#c9a227">33.0 sq.m</text>
+
+    <text x="790" y="268" font-size="16" font-weight="bold" fill="#f2ecdd">TECH WORKBENCH</text>
+    <text x="790" y="292" font-size="16" font-weight="bold" fill="#f2ecdd">&amp; QA</text>
+    <text x="790" y="322" font-size="15" fill="#c9a227">14.0 sq.m</text>
+
+    <text x="926" y="252" font-size="14" font-weight="bold" fill="#f2ecdd">LOADING</text>
+    <text x="926" y="274" font-size="14" font-weight="bold" fill="#f2ecdd">BAY / CR</text>
+    <text x="926" y="304" font-size="14" fill="#c9a227">9.0 sq.m</text>
+
+    <text x="343" y="482" font-size="18" font-weight="bold" fill="#f2ecdd">SOLAR SHOWROOM &amp; DEMO AREA</text>
+    <text x="343" y="512" font-size="15" fill="#c9a227">21.0 sq.m</text>
+
+    <text x="783" y="482" font-size="18" font-weight="bold" fill="#f2ecdd">CLIENT CONSULTATION LOUNGE</text>
+    <text x="783" y="512" font-size="15" fill="#c9a227">17.0 sq.m</text>
+  </g>
+
+  <!-- Entrance + highway -->
+  <line x1="343" y1="584" x2="343" y2="570" stroke="#c9a227" stroke-width="4"/>
+  <polygon points="335,572 351,572 343,558" fill="#c9a227"/>
+  <line x1="60" y1="588" x2="1140" y2="588" stroke="#c9a227" stroke-width="2" stroke-dasharray="14 10" opacity="0.7"/>
+  <text x="600" y="618" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="4" fill="#f2ecdd99">NATIONAL HIGHWAY FRONTAGE — MAIN ENTRANCE</text>
+
+  <!-- Field fleet -->
+  <rect x="100" y="650" width="400" height="96" fill="#14110c" stroke="#c9a227" stroke-width="2" stroke-dasharray="8 7"/>
+  <text x="300" y="690" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#f2ecdd">FIELD FLEET &amp; TESTING GEAR</text>
+  <text x="300" y="716" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f2ecdd99">Service van + tools — no fixed area</text>
+
+  <!-- Note -->
+  <text x="600" y="800" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" fill="#f2ecdd66">ACADEMIC CONCEPT LAYOUT — NOT CONSTRUCTION-READY · REPLACE WITH THE OFFICIAL BUSINESS PLAN FIGURE ANYTIME</text>
+</svg>

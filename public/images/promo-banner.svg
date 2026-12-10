@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" role="img" aria-label="SOLARA promotional campaign banner mockup">
+  <title>SOLARA promo banner mockup — Summer Brownout &amp; Peak Readiness</title>
+  <defs>
+    <linearGradient id="psky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0e16"/>
+      <stop offset="0.62" stop-color="#1a2534"/>
+      <stop offset="0.86" stop-color="#6b4d1f"/>
+      <stop offset="1" stop-color="#caa04a"/>
+    </linearGradient>
+    <radialGradient id="psun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f5d382" stop-opacity="0.8"/>
+      <stop offset="0.45" stop-color="#e8b455" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#e8b455" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="700" fill="url(#psky)"/>
+  <circle cx="1180" cy="418" r="170" fill="url(#psun)"/>
+  <circle cx="1180" cy="418" r="62" fill="#f5cd6e"/>
+
+  <rect y="440" width="1600" height="260" fill="#0c0a07"/>
+
+  <!-- Field panels, right side -->
+  <polygon points="900,560 1210,506 1228,528 920,586" fill="#171310"/>
+  <line x1="900" y1="560" x2="1210" y2="506" stroke="#e8b455" stroke-width="3.5" opacity="0.8"/>
+  <line x1="990" y1="580" x2="990" y2="636" stroke="#171310" stroke-width="8"/>
+  <line x1="1160" y1="548" x2="1160" y2="604" stroke="#171310" stroke-width="8"/>
+  <polygon points="1260,586 1460,548 1474,566 1276,606" fill="#171310"/>
+  <line x1="1260" y1="586" x2="1460" y2="548" stroke="#e8b455" stroke-width="2.5" opacity="0.7"/>
+  <line x1="1330" y1="600" x2="1330" y2="646" stroke="#171310" stroke-width="7"/>
+  <polygon points="1010,648 1180,614 1194,630 1026,666" fill="#14110c"/>
+  <line x1="1010" y1="648" x2="1180" y2="614" stroke="#e8b455" stroke-width="2" opacity="0.6"/>
+
+  <!-- Campaign text -->
+  <text x="120" y="238" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="6" fill="#c9a227">MARCH – MAY CAMPAIGN</text>
+  <text x="120" y="308" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#f2ecdd">Power through the</text>
+  <text x="120" y="378" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#f2ecdd">brownout season.</text>
+  <text x="120" y="424" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#f2ecdd99">Summer readiness with hybrid solar + LiFePO4 storage.</text>
+
+  <rect x="120" y="470" width="352" height="56" fill="#c9a227"/>
+  <text x="296" y="505" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" letter-spacing="2" fill="#100e0a">SIMULATED · ACADEMIC CONCEPT</text>
+
+  <rect x="120" y="590" width="430" height="1.5" fill="#f2ecdd33"/>
+  <text x="120" y="626" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3" fill="#f2ecdd66">SOLARA · SAN JOSE, OCCIDENTAL MINDORO</text>
+</svg>

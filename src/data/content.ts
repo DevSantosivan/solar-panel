@@ -551,7 +551,11 @@ export const FAQS: Faq[] = [
   },
 ]
 
-/** Business Plan figures the user pastes into public\images — wired via PlanFigure. */
+/**
+ * Business Plan figures in public\images — wired via PlanFigure.
+ * `file` is extensionless: PlanFigure tries .png → .jpg → .webp → .svg, so a
+ * real .png saved by the user always wins over the drawn .svg placeholder.
+ */
 export interface PlanVisual {
   file: string
   caption: string
@@ -559,13 +563,13 @@ export interface PlanVisual {
 }
 
 export const PLAN_VISUALS: PlanVisual[] = [
-  { file: 'logo.png', caption: 'Official SOLARA logo — "Solar • Power • Innovation"', kind: 'Logo' },
-  { file: 'hero-banner.png', caption: 'Proposed hero banner visual mockup (academic concept)', kind: 'Mockup' },
-  { file: 'packages-overview.png', caption: 'Turnkey solar packages & maintenance service overview mockup', kind: 'Mockup' },
-  { file: 'floorplan.png', caption: 'Proposed 112 sq.m showroom, consultation lounge, admin office & warehouse floor plan (Figure A-1)', kind: 'Plan' },
-  { file: 'orgchart.png', caption: 'SOLARA organizational chart (Business Plan Section X)', kind: 'Plan' },
-  { file: 'promo-banner.png', caption: 'Sample promotional campaign banner mockup (simulated academic concept)', kind: 'Mockup' },
-  { file: 'revenue-chart.png', caption: 'Year 1 monthly revenue & gross profit trajectory (Business Plan Section XI.G)', kind: 'Chart' },
+  { file: 'logo', caption: 'Official SOLARA logo — "Solar • Power • Innovation"', kind: 'Logo' },
+  { file: 'hero-banner', caption: 'Proposed hero banner visual mockup (academic concept)', kind: 'Mockup' },
+  { file: 'packages-overview', caption: 'Turnkey solar packages & maintenance service overview mockup', kind: 'Mockup' },
+  { file: 'floorplan', caption: 'Proposed 112 sq.m showroom, consultation lounge, admin office & warehouse floor plan (Figure A-1)', kind: 'Plan' },
+  { file: 'orgchart', caption: 'SOLARA organizational chart (Business Plan Section X)', kind: 'Plan' },
+  { file: 'promo-banner', caption: 'Sample promotional campaign banner mockup (simulated academic concept)', kind: 'Mockup' },
+  { file: 'revenue-chart', caption: 'Year 1 monthly revenue & gross profit trajectory (Business Plan Section XI.G)', kind: 'Chart' },
 ]
 
 /** Booking slots: Mon–Sat, 8:00 AM – 5:00 PM baseline. */

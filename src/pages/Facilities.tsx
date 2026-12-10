@@ -39,7 +39,7 @@ export default function Facilities() {
       <section className="section">
         <div className="container">
           <PlanFigure
-            visual={PLAN_VISUALS.find((v) => v.file === 'floorplan.png')!}
+            visual={PLAN_VISUALS.find((v) => v.file === 'floorplan')!}
             large
           />
         </div>

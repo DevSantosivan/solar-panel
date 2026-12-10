@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 840" width="1400" height="840" role="img" aria-label="SOLARA organizational chart with five officers">
+  <title>SOLARA organizational chart — Business Plan Section X</title>
+
+  <rect width="1400" height="840" fill="#100e0a"/>
+
+  <text x="700" y="70" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#f2ecdd">SOLARA ORGANIZATIONAL CHART</text>
+  <text x="700" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f2ecdd99">Business Plan Section X · OMSU BSHM – 4D</text>
+
+  <!-- Connectors -->
+  <g stroke="#f2ecdd55" stroke-width="1.5" fill="none">
+    <line x1="700" y1="270" x2="700" y2="330"/>
+    <line x1="212" y1="330" x2="1187" y2="330"/>
+    <line x1="212" y1="330" x2="212" y2="380"/>
+    <line x1="537" y1="330" x2="537" y2="380"/>
+    <line x1="862" y1="330" x2="862" y2="380"/>
+    <line x1="1187" y1="330" x2="1187" y2="380"/>
+  </g>
+
+  <!-- CEO -->
+  <rect x="460" y="150" width="480" height="120" fill="#1c1812" stroke="#c9a227" stroke-width="2.5"/>
+  <text x="700" y="204" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" letter-spacing="2" fill="#f2ecdd">KATE M. MANALANSANG</text>
+  <text x="700" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2" fill="#c9a227">Chief Executive Officer (CEO)</text>
+
+  <!-- Officers -->
+  <g>
+    <rect x="72" y="380" width="280" height="180" fill="#16130f" stroke="#f2ecdd33" stroke-width="1.5"/>
+    <text x="212" y="444" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f2ecdd">BRITNEY HEART</text>
+    <text x="212" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f2ecdd">R. VICENTE</text>
+    <line x1="162" y1="490" x2="262" y2="490" stroke="#c9a22766" stroke-width="1.5"/>
+    <text x="212" y="524" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#c9a227">Chief Operating</text>
+    <text x="212" y="546" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#c9a227">Officer (COO)</text>
+
+    <rect x="397" y="380" width="280" height="180" fill="#16130f" stroke="#f2ecdd33" stroke-width="1.5"/>
+    <text x="537" y="444" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f2ecdd">JOHN PETER</text>
+    <text x="537" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f2ecdd">A. SERRA</text>
+    <line x1="487" y1="490" x2="587" y2="490" stroke="#c9a22766" stroke-width="1.5"/>
+    <text x="537" y="524" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#c9a227">Finance Officer</text>
+
+    <rect x="722" y="380" width="280" height="180" fill="#16130f" stroke="#f2ecdd33" stroke-width="1.5"/>
+    <text x="862" y="444" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f2ecdd">CYNTHIA LYN P.</text>
+    <text x="862" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f2ecdd">MAGBUDHI</text>
+    <line x1="812" y1="490" x2="912" y2="490" stroke="#c9a22766" stroke-width="1.5"/>
+    <text x="862" y="524" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#c9a227">Sales and Marketing</text>
+    <text x="862" y="546" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#c9a227">Officer</text>
+
+    <rect x="1047" y="380" width="280" height="180" fill="#16130f" stroke="#f2ecdd33" stroke-width="1.5"/>
+    <text x="1187" y="444" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f2ecdd">LEE HYACINTH</text>
+    <text x="1187" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f2ecdd">C. TORDA</text>
+    <line x1="1137" y1="490" x2="1237" y2="490" stroke="#c9a22766" stroke-width="1.5"/>
+    <text x="1187" y="524" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#c9a227">Production Officer</text>
+  </g>
+
+  <text x="700" y="760" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2" fill="#f2ecdd66">OFFICER PHOTOGRAPHS APPEAR ONLY WITH EXPLICIT WRITTEN CONSENT · ACADEMIC CONCEPT</text>
+</svg>
