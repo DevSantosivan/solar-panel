@@ -62,9 +62,7 @@ export default function Home() {
         <div className="hero__scrim" aria-hidden="true" />
 
         <div className="hero__inner">
-          <span className="hero__kicker" data-hero-kicker>
-            {ACADEMIC.badge}
-          </span>
+        
 
           <h1 className="display-xl hero__title">
             <span className="hero__mask">
